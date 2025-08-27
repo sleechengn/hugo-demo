@@ -1,0 +1,19 @@
+baseURL = 'http://192.168.13.53/proxy/1313/'
+#languageCode = 'en-us'
+defaultContentLanguage = "zh"
+title = 'DerC,s Blog'
+theme = 'ananke'
+
+# serve debug
+# hugo server --bind 0.0.0.0 --baseURL http://192.168.13.53/proxy/1313/
+
+# new post
+# hugo new content content/posts/about.md
+
+# code-server https://github.com/sleechengn/hugo
+
+# create site
+# hugo new site quickstart
+# cd quickstart
+# git submodule add https://github.com/theNewDynamic/gohugo-theme-ananke.git themes/ananke
+# echo "theme = 'ananke'" >> hugo.toml
